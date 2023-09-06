@@ -1,3 +1,5 @@
+*This feature exists as of version 0.3.0 of McWebserver*
+
 The API is split into two parts. the Simple API and the Advanced API.
 
 # What is an API?
@@ -203,5 +205,68 @@ http://localhost:8080/api/v1/getall
 ```
 - Response:
 ```json
-["20"]
+{
+	"SERVER_IP": "",
+	"SERVER_PORT": 25565,
+	"SERVER_NAME": "Server",
+	"DEFAULT_GAME_MODE": "SURVIVAL",
+	"LOADER_VERSION": "0.14.22",
+	"METADATA": {
+		"DESCRIPTION": "A Minecraft Server",
+		"PLAYERS": {
+			"MAX": 20,
+			"ONLINE": 1,
+			"SAMPLE": [
+				{
+					"ID": "00000000-0000-0000-0000-000000000000",
+					"NAME": "Anonymous Player",
+					"LEGACY": false
+				}
+			]
+		},
+		"VERSION": {
+			"version": "1.20.1",
+			"protocol": 763
+		},
+		"FAVICON": "/api/v1/servericon",
+		"SECURE_CHAT_EINFORCED": true
+	},
+	"TICKS": 29066,
+	"TICK_TIME": 4.6665154,
+	"TIME_REFERENCE": 29606414
+}
+```
+
+## Errors
+When interacting with the API some errors can occur.
+
+### Bad Request
+- Occurs when a request doesn't exist
+```
+http://localhost:8080/api/v1/getmotd
+```
+In this example the request is wrong. `getmotd` isn't a valid request.
+- Response
+```json
+{
+	"error": {
+		"status": 400,
+		"message": "Bad Request"
+	}
+}
+```
+
+### Internal Server Error
+- Occurs when something unexpected happens internally while handling the request. This most likely has nothing to do with you.
+
+One possible way of getting the error message is to send the request before the server has fully started, more precise while loading the world.
+
+- Response
+```json
+{
+	"error": {
+		"status": 500,
+		"message": "Internal Server Error"
+	}
+}
 ```
