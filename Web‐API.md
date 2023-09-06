@@ -131,11 +131,11 @@ http://localhost:8080/api/v1/playernames
 - Response:
 ```json
 [
-   {
-      "ID": "c888eef5-edb7-4ceb-bbf3-987731de9747",
-      "NAME": "Jonas_Jones",
-      "LEGACY": false
-   }
+	{
+		"ID": "c888eef5-edb7-4ceb-bbf3-987731de9747",
+		"NAME": "Jonas_Jones",
+		"LEGACY": false
+	}
 ]
 ```
 
@@ -236,6 +236,14 @@ http://localhost:8080/api/v1/getall
 	"TIME_REFERENCE": 29606414
 }
 ```
+
+### Server Favicon
+- Returns the server icon image in form of a png
+```
+http://localhost:8080/api/v1/favicon
+```
+- Response
+[image/png]
 
 ## Errors
 When interacting with the API some errors can occur.
