@@ -1,7 +1,3 @@
-Welcome to the McWebserver wiki!
+## The Wiki moved!
 
-- [Setup](https://github.com/J-onasJones/McWebserver/wiki/1.-Setup)
-- [Mod Configuration (config-file)](https://github.com/J-onasJones/McWebserver/wiki/2.-Mod-Configuration-(config-file))
-- [Web-API](https://github.com/J-onasJones/McWebserver/wiki/3.-Web%E2%80%90API)
-
-Use The sidebar to navigate --->
+It is now available at [https://wiki.jonasjones.dev/McWebserver](https://wiki.jonasjones.dev/McWebserver)
